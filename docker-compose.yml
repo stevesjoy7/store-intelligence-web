@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: store_intelligence_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app/app
+      - ./events.sqlite:/app/events.sqlite
+      - ./pos_transactions.csv:/app/pos_transactions.csv
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

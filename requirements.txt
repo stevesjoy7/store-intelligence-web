@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+sqlite3-api; sys_platform == "none" # native
+requests
+opencv-python-headless
+ultralytics
+pytest
+pandas
+python-multipart
+sqlalchemy
